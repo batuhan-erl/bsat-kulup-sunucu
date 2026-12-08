@@ -1,0 +1,27 @@
+HTTP/1.1 200 OK
+Server: nginx/1.28.3 (Ubuntu)
+Date: Tue, 08 Dec 2026 10:22:57 GMT
+Content-Type: text/html
+Content-Length: 241
+Last-Modified: Tue, 08 Dec 2026 10:22:51 GMT
+Connection: keep-alive
+ETag: "6b17da7b-f1"
+Accept-Ranges: bytes
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Kulüp Sunucusu - 8035</title>
+</head>
+<body>
+  <h1>Kulüp Sunucusu Yayında</h1>
+  <p>Öğrenci No: B251200035 | Kullanıcı: legion | Port: 8035</p>
+</body>
+</html>
+total 20
+drwxrwxr-x 2 legion kulup  4096 Dec  8 13:22 .
+drwxr-xr-x 3 root   root   4096 Dec  8 13:18 ..
+-rwxr-xr-x 1 legion legion  365 Dec  8 13:21 duyuru.sh
+-rw-rw-r-- 1 legion legion   76 Dec  8 13:21 duyurular.txt
+-rw-r--r-- 1 legion legion  241 Dec  8 13:22 index.html
