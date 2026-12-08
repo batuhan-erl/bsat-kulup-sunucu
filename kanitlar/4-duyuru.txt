@@ -1,0 +1,7 @@
+Duyuru eklendi: [2026-12-08 13:21] Kulüp sunucusu 8035 portu üzerinden yayına başladı.
+[2026-12-08 13:21] Kulüp sunucusu 8035 portu üzerinden yayına başladı.
+total 16
+drwxrwxr-x 2 legion kulup  4096 Dec  8 13:21 .
+drwxr-xr-x 3 root   root   4096 Dec  8 13:18 ..
+-rwxr-xr-x 1 legion legion  365 Dec  8 13:21 duyuru.sh
+-rw-rw-r-- 1 legion legion   76 Dec  8 13:21 duyurular.txt
